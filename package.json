@@ -1,0 +1,11 @@
+{
+  "name": "cdmx-session-tunes",
+  "version": "1.0.0",
+  "description": "cdmx session tunes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Brendan Alexander",
+  "license": "ISC"
+}
